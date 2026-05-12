@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31229.75
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Skynet1", "Skynet1\Skynet1.vcxproj", "{4B671CB9-BE74-4F70-80CA-84E0BF3994F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4B671CB9-BE74-4F70-80CA-84E0BF3994F7}.Debug|x64.ActiveCfg = Debug|x64
+		{4B671CB9-BE74-4F70-80CA-84E0BF3994F7}.Debug|x64.Build.0 = Debug|x64
+		{4B671CB9-BE74-4F70-80CA-84E0BF3994F7}.Debug|x86.ActiveCfg = Debug|Win32
+		{4B671CB9-BE74-4F70-80CA-84E0BF3994F7}.Debug|x86.Build.0 = Debug|Win32
+		{4B671CB9-BE74-4F70-80CA-84E0BF3994F7}.Release|x64.ActiveCfg = Release|x64
+		{4B671CB9-BE74-4F70-80CA-84E0BF3994F7}.Release|x64.Build.0 = Release|x64
+		{4B671CB9-BE74-4F70-80CA-84E0BF3994F7}.Release|x86.ActiveCfg = Release|Win32
+		{4B671CB9-BE74-4F70-80CA-84E0BF3994F7}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {03EC57FD-13DE-4868-BE6E-957BAB1F5E78}
+	EndGlobalSection
+EndGlobal
